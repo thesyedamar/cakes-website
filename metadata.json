@@ -1,0 +1,6 @@
+{
+  "name": "Zawadi Cakes",
+  "description": "Handmade artisan tortes and celebration cakes baked fresh every morning in Nairobi, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
